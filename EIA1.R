@@ -2,9 +2,8 @@
 setwd("/Users/clareduganne/Desktop/Environmental_Impact_Assessment")
 
 library(readxl)
-library(readr)
-library(dplyr)
-library(stringr)
+library(tidyverse)
+
 
 #reading files I want to compare in 
 #comparing species sighted 2km radius of Lochranza and Scottish protected species list
@@ -28,3 +27,10 @@ arranprotected <- arranprotected |>rename('Schedule or Annex Listing' = ...5)
 
 #writing arranprotected as a .csv
 write_csv(arranprotected, "arranprotected.csv")
+
+
+
+#citing
+citation("tidyverse")
+citation("readxl")
+citation("fields")
