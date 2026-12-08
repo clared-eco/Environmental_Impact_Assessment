@@ -1,0 +1,1 @@
+All files for environmental impact assessment project. Uploaded R files are for creation of graphs for specific taxonomic groups. Files used in QGIS uploaded as. Metadata of all field collection data is uploaded.
